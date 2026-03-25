@@ -1,0 +1,2 @@
+model_name,accuracy,precision,recall,f1_score,training_samples,test_samples,features_count
+Gradient Boosting,0.9333,0.9334,0.9333,0.9321,960,240,58
